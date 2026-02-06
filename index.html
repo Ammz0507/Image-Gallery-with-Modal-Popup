@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Discovery Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="gallery-wrapper">
+        <header>
+            <h1>VISION<span>VAULT</span></h1>
+        </header>
+
+        <div class="main-grid">
+            <div class="img-card" onclick="openModal('nature')">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Nature">
+                <div class="overlay">Explore Nature</div>
+            </div>
+            <div class="img-card" onclick="openModal('tech')">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Technology">
+                <div class="overlay">Explore Tech</div>
+            </div>
+            <div class="img-card" onclick="openModal('city')">
+                <img src="https://images.unsplash.com/photo-1449034446853-66c86144b0ad?auto=format&fit=crop&w=800&q=80" alt="Architecture">
+                <div class="overlay">Explore City</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modalOverlay" class="modal-overlay">
+        <div class="modal-card">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            
+            <div class="modal-layout">
+                <div class="display-section">
+                    <img id="activeImg" src="" alt="Main">
+                </div>
+                
+                <div class="content-section">
+                    <h2 id="activeTitle"></h2>
+                    <p id="activeDesc"></p>
+                    
+                    <div class="related-box">
+                        <h3>Switch View</h3>
+                        <div class="thumbnail-bar" id="thumbBar"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
